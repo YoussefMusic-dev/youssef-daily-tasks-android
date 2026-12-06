@@ -1,0 +1,4 @@
+-keep class * extends androidx.room.RoomDatabase { <init>(); }
+-keep @androidx.room.Entity class * { *; }
+-keepclassmembers enum com.youssef.dailytasks.data.** { *; }
+-keep class com.youssef.dailytasks.alarm.** { *; }
